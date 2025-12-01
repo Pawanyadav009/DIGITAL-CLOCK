@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            height: 100vh;
+            width: 100vw;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(blue, rgb(130, 6, 192));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+        .container{
+            height: 180px;
+            width: 200px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            color: white;
+
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container"></div>
+    
+
+
+    <script>
+        let container = document.querySelector('.container')
+        
+        function fun(){
+            let date = new Date()
+            let hours = date.getHours();
+            let minutes = date.getMinutes();
+            let seconds = date.getSeconds();
+            container.textContent = `${hours}: ${minutes} : ${seconds}`;
+        }
+        setInterval(fun,1000)
+
+    </script>
+</body>
+</html>
